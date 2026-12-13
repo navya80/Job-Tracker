@@ -1,0 +1,412 @@
+
+/* ==============================
+   GLOBAL STYLES
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f3f6fb;
+  color: #263247;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* ==============================
+   MAIN APP
+================================= */
+
+.app {
+  min-height: 100vh;
+}
+
+/* ==============================
+   HEADER
+================================= */
+
+.header {
+  background: linear-gradient(135deg, #172554, #2563eb);
+  color: white;
+  padding: 35px 8%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.header h1 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.header p {
+  font-size: 15px;
+  color: #dbeafe;
+}
+
+/* ==============================
+   MAIN CONTAINER
+================================= */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 35px auto;
+}
+
+/* ==============================
+   DASHBOARD STATISTICS
+================================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.stats .card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e5eaf3;
+  box-shadow: 0 5px 18px rgba(30, 58, 138, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stats .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 24px rgba(30, 58, 138, 0.12);
+}
+
+.stats .card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.stats .card h2 {
+  font-size: 32px;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+/* ==============================
+   COMMON SECTION STYLES
+================================= */
+
+.form-section,
+.search-section,
+.applications-section {
+  background: white;
+  padding: 28px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  border: 1px solid #e5eaf3;
+  box-shadow: 0 5px 18px rgba(30, 58, 138, 0.05);
+}
+
+.form-section h2,
+.search-section h2,
+.applications-section h2 {
+  font-size: 21px;
+  color: #172554;
+  margin-bottom: 22px;
+}
+
+/* ==============================
+   APPLICATION FORM
+================================= */
+
+.form-section form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.form-section input,
+.form-section select,
+.search-controls input,
+.search-controls select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d7deea;
+  border-radius: 8px;
+  background: #fff;
+  color: #263247;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-section input::placeholder,
+.search-controls input::placeholder {
+  color: #94a3b8;
+}
+
+/* ==============================
+   BUTTONS
+================================= */
+
+button {
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.form-section form > button {
+  background: #2563eb;
+  color: white;
+}
+
+.form-section form > button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.form-section form .cancel-btn {
+  background: #64748b;
+  color: white;
+}
+
+.form-section form .cancel-btn:hover {
+  background: #475569;
+}
+
+/* ==============================
+   SEARCH AND FILTER
+================================= */
+
+.search-section {
+  background: #fdfefe;
+}
+
+.search-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+}
+
+.results-count {
+  margin-top: 15px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ==============================
+   APPLICATION LIST
+================================= */
+
+.application-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.application-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  background: #ffffff;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #2563eb;
+  border-radius: 11px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.application-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(30, 58, 138, 0.09);
+}
+
+.job-info {
+  min-width: 0;
+}
+
+.job-info h3 {
+  color: #1e3a8a;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.job-info p {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 9px;
+  overflow-wrap: anywhere;
+}
+
+.job-info strong {
+  color: #334155;
+}
+
+/* ==============================
+   STATUS BADGES
+================================= */
+
+.status {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status.applied {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.status.interview {
+  color: #a16207;
+  background: #fef3c7;
+}
+
+.status.offer {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.status.rejected {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+/* ==============================
+   EDIT AND DELETE ACTIONS
+================================= */
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.actions button {
+  padding: 9px 15px;
+  min-width: 75px;
+}
+
+.actions button:first-child {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.actions button:first-child:hover {
+  background: #bfdbfe;
+}
+
+.actions .delete-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.actions .delete-btn:hover {
+  background: #fecaca;
+}
+
+/* ==============================
+   ERROR AND EMPTY MESSAGES
+================================= */
+
+.error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #94a3b8;
+  padding: 35px 10px;
+  font-size: 15px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .application-list {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    width: 94%;
+  }
+}
+
+@media (max-width: 650px) {
+  .header {
+    padding: 28px 6%;
+  }
+
+  .header h1 {
+    font-size: 27px;
+  }
+
+  .container {
+    width: 94%;
+    margin: 22px auto;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .stats .card {
+    padding: 19px;
+  }
+
+  .form-section,
+  .search-section,
+  .applications-section {
+    padding: 19px;
+  }
+
+  .form-section form {
+    grid-template-columns: 1fr;
+  }
+
+  .search-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .application-card {
+    flex-direction: column;
+  }
+
+  .actions {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .actions button {
+    flex: 1;
+  }
+}
