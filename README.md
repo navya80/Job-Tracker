@@ -217,8 +217,6 @@ Add a screenshot showing the application management functionality here.
 ### Demonstration Links
 
 - GitHub Repository: https://github.com/navya80/Job-Tracker
-- Live Application: Not deployed yet.
-- Demo Video: Add your demonstration video link if recorded.
 
 ## 8. AI Development Experience – Code0
 
@@ -307,8 +305,6 @@ Document actual test results before submission.
 - Deployment to cloud hosting platforms.
 
 ## 13. Author
-
-Developed as a MERN Stack Software Developer Internship Assessment Project.
 
 **GitHub Repository:**  
 https://github.com/navya80/Job-Tracker
